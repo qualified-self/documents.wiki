@@ -24,3 +24,28 @@ analogWrite(3, value / 4);
 Why do we need to perform that division by 4? That's because while the ADC gives us 10-bit values, the PWM only supports 8-bits. But again, why is this important to know for an artist? And what exactly does it have to do with our artistic intention, which is just to reroute the signal.
 
 These cases are true not only for Arduino, but for most softwares, languages and platforms used by artists, such as Max/MSP, Processing, or Python. And while there certainly exist tools for some of them to process data better (such as signal processing libraries), these tools are often intended for either music practitioners or scientists. Furthermore, there lacks a common, cross-platform approach on how to "deal with data".
+
+# The solution
+
+The solution proposed here is to create a general-purpose API for simple, real-time data processing for media artists. The objectives are as follow:
+1. Allow artists concentrate on the creative dimension of their work rather than on irrelevant numerical questions.
+2. Facilitate interoperability between applications, team work and learning by favouring an easily understandable, cross-platform way of thinking about real-time signals.
+
+The API will have the following characteristics:
+* Real-time (!)
+* Lo-fi (artists can tolerate low precision)
+* Robust (it needs to tolerate changes in the sensory context without breaking down, because media artworks are often presented in environments that are difficult to fully control)
+* Cross-platform (the same concepts and functions should be recognizable across many different tools artists use)
+* Easy to learn (concepts in the API should be chosen carefully to respond to common problems artists face ie. limited to only a few functions that will solve 95% of your problems)
+
+# Some ideas (brainstorm)
+
+* The basic data unit should be a 32-bit float
+* It should always stay between 0 and 1 (this one might be hard to keep 100% of time, there could be option for \[-1,+1\] and \[-inf,+inf\])
+
+* Smoothing (low-pass filtering)
+* Debouncing (ie. 0/1 signals smoothing)
+* Normalizing
+* Detecting peaks
+* Detecting beats (ie. frequency + phase)
+* Power spectrum
