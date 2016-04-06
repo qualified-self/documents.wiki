@@ -29,8 +29,9 @@ These cases are true not only for Arduino, but for most softwares, languages and
 
 The solution proposed here is to create a general-purpose API for simple, real-time data processing for media artists. The objectives are as follow:
 
-1. Allow artists concentrate on the creative dimension of their work rather than on irrelevant numerical questions.
+1. Allow artists to concentrate on the creative dimension of their work rather than on irrelevant numerical questions.
 2. Facilitate interoperability between applications, team work and learning by favouring an easily understandable, cross-platform way of thinking about real-time signals.
+3. Provide artists with simple, accessible, easy-to-understand tools that grasp high-level concepts such as "normalizing" and "detecting peaks" (rather than specific, arcane techniques on "how" to extract these informations such as "FFT", "zero-crossing" or "Chebyshev filtering").
 
 The API will have the following characteristics:
 * Real-time (!)
