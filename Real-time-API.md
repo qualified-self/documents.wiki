@@ -52,3 +52,12 @@ Tentative list of functions:
 * Detecting peaks
 * Detecting beats (ie. frequency + phase)
 * Power spectrum
+
+Also, I was thinking one way to convey some of these concepts in a nutshell and encourage the cross-application aspects would be to create a "verb" based on the software name. For example, let's say the API is called "Bob" we could say "bobify your data". Example:
+```
+Emma: What's going on nothing is working!!!
+Marc: Have you bobified your inputs?
+Emma: Of course I have! Have you bobified your outputs?
+Marc: ... ...
+Marc: Shit.
+```
