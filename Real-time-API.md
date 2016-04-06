@@ -1,6 +1,6 @@
 # The problem
 
-Media artists work with real-time sensory signals all the time. However, few artists really "know their signals" and how to extract high-level informations from them (such as debouncing, smoothing, normalizing, detecting peaks and regularities). There currently does not exist any simple, widely-adoptable way to do this.
+Media artists work with real-time sensory signals all the time. However, few artists (especially beginners) really "know their signals" and how to extract high-level informations from them (such as debouncing, smoothing, normalizing, detecting peaks and regularities). There currently does not exist any simple, widely-adoptable way to do this. There is no accessible, readily-available source of information on the subject.
 
 Consider the following case of learning how to work with a simple photoresistor sensor plugged into an Arduino board on analog pin 0. The code reads as follow:
 ```
@@ -62,3 +62,7 @@ Marc: ... ...
 Emma: (frowning)
 Marc: Shit.
 ```
+
+# References/inspirations
+
+[Plaquette](https://github.com/SofaPirate/Plaquette) An Arduino library/framework that implements these ideas
