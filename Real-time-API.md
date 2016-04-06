@@ -59,5 +59,6 @@ Emma: What's going on nothing is working!!!
 Marc: Have you bobified your inputs?
 Emma: Of course I have! Have you bobified your outputs?
 Marc: ... ...
+Emma: (frowning)
 Marc: Shit.
 ```
