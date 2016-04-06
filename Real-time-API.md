@@ -12,9 +12,9 @@ The value read is the raw 10-bits value returned by the ADC and thus reads as an
 if (value > 607)
   // do something
 ```
-Nice. But there are many problems with this. First, while it might work under certain light conditions, it will likely stop working if these conditions change, forcing us to make adjustments by hand to the threshold value. Second, and perhaps more importantly, this piece of code does not really expressed what we are after. We don't want to know of the light is above "607": what we really want to know is whether it is significantly above average.
+Nice. But there are two problems with this. First, while it might work under certain light conditions, it will likely stop working if these conditions change, forcing us to make adjustments by hand to the threshold value. Second, and perhaps more importantly, this piece of code does not really expressed what we are after. We don't want to know of the light is above "607": what we really want to know is whether it is significantly above average.
 
-What this example shows is that the way we are teaching and learning about sensor data is ineffective for creative applications. Raw digital data lacks expressiveness. Furthermore, it makes interoperability difficult, often even within a certain environment.
+What this example shows is that the way we are teaching and learning about sensor data is ineffective for creative applications. In other words: *raw digital data lacks expressiveness*. Furthermore, it makes interoperability difficult, often even within a certain environment.
 
 Continuing with our example, consider how one would take the input value and directly reroute it to an analog (PWM) output on pin 3:
 ```
