@@ -1,4 +1,4 @@
-# The problem
+# Rationale
 
 Media artists work with real-time sensory signals all the time. However, few artists (especially beginners) really "know their signals" and how to extract high-level informations from them (such as debouncing, smoothing, normalizing, detecting peaks and regularities). There currently does not exist any simple, widely-adoptable way to do this. There is no accessible, readily-available source of information on the subject.
 
@@ -25,9 +25,9 @@ Why do we need to perform that division by 4? That's because while the ADC gives
 
 These cases are true not only for Arduino, but for most softwares, languages and platforms used by artists, such as Max/MSP, Processing, or Python. And while there certainly exist tools for some of them to process data better (such as signal processing libraries), these tools are often intended for either music practitioners or scientists. Furthermore, there lacks a common, cross-platform approach on how to "deal with data".
 
-# The solution
+# A new standard
 
-The solution proposed here is to create a general-purpose API for simple, real-time data processing for media artists. The objectives are as follow:
+As a way to address these issues, we propose to create a general-purpose API for simple, real-time data processing for media artists. The objectives are as follow:
 
 1. Allow artists to concentrate on the creative dimension of their work rather than on irrelevant numerical questions.
 2. Facilitate interoperability between applications, team work and learning by favouring an easily understandable, cross-platform way of thinking about real-time signals.
