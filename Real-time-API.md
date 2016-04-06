@@ -43,6 +43,7 @@ The API will have the following characteristics:
 * The basic data unit should be a 32-bit float
 * It should always stay between 0 and 1 (this one might be hard to keep 100% of time, there could be option for \[-1,+1\] and \[-inf,+inf\])
 
+Tentative list of functions:
 * Smoothing (low-pass filtering)
 * Debouncing (ie. 0/1 signals smoothing)
 * Normalizing
