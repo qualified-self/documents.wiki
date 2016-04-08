@@ -1,5 +1,3 @@
-I suggest the following file structure for the database.
-
 Base directory
 ==============
 
@@ -15,6 +13,35 @@ N: Number (01-99)
 
 Inside the directory
 ====================
+
+Experiment listing
+------------------
+
+```
+YYYY-MM-DD-NN_Notes.md
+```
+
+File in .md format containing notes about the experiments. Template:
+```
+Basic info
+==========
+Date:       YYYY-MM-DD
+No:         NN
+Start time: HH:MM:ss
+End time:   HH:MM:ss
+
+Description
+===========
+Phase 1 (MM:ss) : ...
+Phase 2 (MM:ss) : ...
+Phase 3 (MM:ss) : ...
+...
+
+Notes
+=====
+(extra notes)
+
+```
 
 SMP files (raw files from the SD card)
 --------------------------------------
