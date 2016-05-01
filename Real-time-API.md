@@ -40,10 +40,27 @@ The API will have the following characteristics:
 * Cross-platform (the same concepts and functions should be recognizable across many different tools artists use)
 * Easy to learn (concepts in the API should be chosen carefully to respond to common problems artists face ie. limited to only a few functions that will solve 95% of your problems)
 
-# Some ideas (brainstorm)
+# Specs (in progress)
 
-* The basic data unit should be a 32-bit float
-* It should always stay between 0 and 1 (this one might be hard to keep 100% of time, there could be option for \[-1,+1\] and \[-inf,+inf\])
+## Datatype
+
+* The basic data unit is a 32-bit float (IEEE 754)
+* Typically the values are either:
+  * in \[0, 1\]
+  * in \[-1, 1\] (for audio-like data)
+  * in \[-inf,+inf\] (centered at zero, for normalized data)
+
+## Functions
+
+* "Rescaler": rescale/stretch value in \[0, 1\] based on min/max value
+  * (x - min_x) / (max_x - min_x)
+  * might be combined with a simple/small median or low-pass filter to prevent outliers
+* "Smoother": low-pass filtering (exponential moving average)
+* "Normalizer": normalize data to a N(0, 1) in \[-inf, +inf\]
+  * two modes: exponential moving normalization (adaptive) OR standard (full)
+* "Thresholder": "triggers" (0/1) when value goes over or below a certain threshold
+
+# Some ideas (brainstorm)
 
 Tentative list of functions:
 * Smoothing (low-pass filtering)
