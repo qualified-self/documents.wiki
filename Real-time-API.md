@@ -82,4 +82,6 @@ Marc: Shit.
 
 # References/inspirations
 
-[Plaquette](https://github.com/SofaPirate/Plaquette) An Arduino library/framework that implements these ideas
+* [Plaquette](https://github.com/SofaPirate/Plaquette) An Arduino library/framework that implements these ideas
+* Mapping library Pd (Hand Christof Steiner)
+* Tempi (Alex Quessy)
