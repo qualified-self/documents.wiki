@@ -6,7 +6,7 @@
 
 # Proposal
 
-A simple, flexible protocol inspired from OSC that would allow 3 modes: ASCII (more expressive, less efficient, for debugging), binary (less expressive, faster, packed, based on (SLIP)[https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol]), binary + checksum (like binary but more robust).
+A simple, flexible protocol inspired from OSC that would allow 3 modes: ASCII (more expressive, less efficient, for debugging), binary (less expressive, faster, packed, based on [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol)), binary + checksum (like binary but more robust).
 
 # Format
 
@@ -25,7 +25,7 @@ Each message reads as follow:
 * *checksum*: checksum (for the binary+checksum mode)
 * *end*: single byte, marks the end of the message
   * in ASCII mode it is endline (ASCII code 13)
-  * in binary modes it is 0xC0 (like in (SLIP)[https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol])
+  * in binary modes it is 0xC0 (like in [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol))
 * escape characters:
   * in ASCII mode reserved characters such as newline and spaces can be escaped using '\' (including '\' itself)
   * in binary mode reserved characters can be escaped like in SLIP
