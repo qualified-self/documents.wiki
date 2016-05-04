@@ -7,6 +7,7 @@
 # Proposal
 
 A simple, flexible protocol inspired from OSC that would allow 3 modes:
+
 1. ASCII: more expressive, less efficient, for debugging
 2. binary: less expressive, faster, packed, based on [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol)
 3. binary + checksum: like binary but more robust
