@@ -6,16 +6,26 @@
 
 # Proposal
 
-A simple, flexible protocol inspired from OSC that would allow 3 modes: ASCII (more expressive, less efficient, for debugging), binary (less expressive, faster), binary + checksum (like binary but more robust).
+A simple, flexible protocol inspired from OSC that would allow 3 modes: ASCII (more expressive, less efficient, for debugging), binary (less expressive, faster, packed, based on (SLIP)[https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol]), binary + checksum (like binary but more robust).
 
 # Format
 
 Each message reads as follow:
-```<cmd>[arg1][arg2]...[argN][checksum]<end>```
+```
+<cmd>[arg1][arg2]...[argN][checksum]<end>
+```
 
-* ```<cmd>```: single byte, determines both the message *mode* and a user-defined *command* which is represented as a single ASCII letter char in \[A-Za-z\]
-  * in ASCII mode ```<cmd>``` is the command char itself
-  * in binary modes ```<cmd>``` should give the info about the mode + the command (compressed) (TO BE REFINED)
-* ```[argX]```: argument to the command, size may vary depending on type
-* ```[checksum]```: checksum (for the binary+checksum mode)
-* ```<end>```: single byte, marks the end of the message
+* *cmd*: single byte, determines both the message *mode* and a user-defined *command* which is represented as a single ASCII letter char in \[A-Za-z\]
+  * in ASCII mode *cmd* is the *command* char itself (ascii codes: 65-90, 97-122)
+  * in binary mode *cmd* is 128 + *commandcode* (commandcode = 0..25 for A-Z, 26..51 for a-z)
+  * in binary checksum mode *cmd* is 192 + *commandcode*
+* *argX*: argument to the command, size may vary depending on type
+  * in ASCII mode arguments are separated by spaces
+  * in binary modes arguments are "packed" (eg. booleans take 1 bit)
+* *checksum*: checksum (for the binary+checksum mode)
+* *end*: single byte, marks the end of the message
+  * in ASCII mode it is endline (ASCII code 13)
+  * in binary modes it is 0xC0 (like in (SLIP)[https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol])
+* escape characters:
+  * in ASCII mode reserved characters such as newline and spaces can be escaped using '\' (including '\' itself)
+  * in binary mode reserved characters can be escaped like in SLIP
