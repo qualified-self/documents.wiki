@@ -1,12 +1,17 @@
 # Rationale
 
 * On laptop-based systems there are two standards that are used in media art: MIDI and OSC
-* However on Arduino and other embedded systems there is no equivalent: there are a bunch of protocols (it is messy)
-* This is a challenge that we could address: a standard communication protocol for embedded devices
+* However on Arduino and other embedded systems that use serial communication there is no equivalent: there are a bunch of protocols (it is messy)
+* This is a challenge that we could address: a standard serial communication protocol for embedded devices designed specifically for artists/designers
 
 # Proposal
 
-A simple, flexible protocol inspired from OSC that would allow 3 modes: ASCII (more expressive, less efficient, for debugging), binary (less expressive, faster, packed, based on [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol)), binary + checksum (like binary but more robust).
+A simple, flexible protocol inspired from OSC that would allow 3 modes:
+1. ASCII: more expressive, less efficient, for debugging
+2. binary: less expressive, faster, packed, based on [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol)
+3. binary + checksum: like binary but more robust
+
+The libraries designed to take care of the protocol would allow easy switch between these modes. In a typical application, one would start with the ASCII mode to test their application and might later on switch to one of the binary modes if more efficiency is needed.
 
 # Format
 
