@@ -26,6 +26,21 @@ Each message reads as follow:
 * *end*: single byte, marks the end of the message
   * in ASCII mode it is endline (ASCII code 13)
   * in binary modes it is 0xC0 (like in [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol))
-* escape characters:
+
+## Escape characters
   * in ASCII mode reserved characters such as newline and spaces can be escaped using '\' (including '\' itself)
   * in binary mode reserved characters can be escaped like in SLIP
+
+## Command header
+
+This is a bitwise view of the command header:
+```
+ASCII mode:
+|0|1|2|3|4|5|6|7|
+|0|   command   | 
+
+Binary mode:
+|0|1|2|3|4|5|6|7|
+|1|c|commandcode| 
+c = checksum?
+```
