@@ -43,6 +43,7 @@ The API will have the following characteristics:
 # Specs (in progress)
 
 Link: [alignment techniques](http://electronics.stackexchange.com/questions/186254/serial-protocol-delimiting-synchronization-techniques)
+[COBS](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing) looks like a very nice and simple way of aligning streams of byte
 
 ## Datatype
 
