@@ -50,3 +50,11 @@ Binary mode:
 |1|c|commandcode| 
 c = checksum?
 ```
+
+Links: 
+* [alignment techniques](http://electronics.stackexchange.com/questions/186254/serial-protocol-delimiting-synchronization-techniques)
+* [ByteStream](https://github.com/thomasfredericks/ByteStream) Thomas's library for encoding messages for Arduino
+* [COBS](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing) looks like a very nice and simple way of aligning streams of byte
+* [COBS/R](https://pythonhosted.org/cobs/cobsr-intro.html) A variant that tries to save one byte, especially for short messages
+
+The problem is that we need a way to differentiate ASCII messages from non-ASCII messages. This can only be done if we ensure that we have a special END or BEGIN bytecode that will never appear in binary messages and only appear in ASCII messages for its purpose (eg. \n). Conversely, we also need another END or BEGIN bytecode that will never appear in ASCII messages and only appear in binary messages for its intended purpose.
