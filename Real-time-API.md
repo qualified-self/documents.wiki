@@ -42,6 +42,8 @@ The API will have the following characteristics:
 
 # Specs (in progress)
 
+Link: [alignment techniques](http://electronics.stackexchange.com/questions/186254/serial-protocol-delimiting-synchronization-techniques)
+
 ## Datatype
 
 * The basic data unit is a 32-bit float (IEEE 754)
