@@ -71,6 +71,7 @@ Link: http://www.iannix.org/en/
 + Supports OSC and MIDI;
 + Open-source;
 - Already complex for new users (needs better argumentation)???? hard for non-tech & non-programmers artists;
+[Review: Iannix]
 
 ##Behavioral trees
 Link: http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php
