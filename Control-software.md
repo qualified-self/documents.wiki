@@ -24,49 +24,47 @@
 - realtime, for live performances, but latency is not critical;
 
 #Alternatives available today
-###ZeroMCue
-Link: http://zeromq.org/
 
-###Qlab
+##Qlab
 Link: https://figure53.com/qlab/
 + Commercial, Stable, with advanced functionalities
 - Mac only;
 - Paid;
 - Simple cueing based on timelines;
 
-###Vezer
+##Vezer
 Link: http://imimot.com/vezer/
 + Commercial, Stable, with advanced functionalities
 - Mac only;
 - Paid;
 - Simple cueing based on timelines;
 
-###ShowCueSystem
+##ShowCueSystem
 Link: http://www.showcuesystems.com
 + Commercial, stable, with advanced functionalities
 - Windows only;
 - Paid;
 - Simple cueing based on timelines;
 
-###Openshow
+##Openshow
 Link: https://github.com/mapmapteam/openshow
 + Open-source & in its beginnings (we can model it to our needs);
 - Lots of work to do;
 - Simple cueing based on timelines;
 
-###Duration
+##Duration
 Link: http://www.duration.cc/
 + Open-source;
 - No support to MIDI, DMX;
 - Simple cueing based on timelines;
 
-###Libmapper
+##Libmapper
 Link: https://libmapper.github.io/
 + Support users to create advanced mappings for realtime applications;
 - No support to MIDI, DMX;
 - Not focused on cue triggering, and in events happening overtime;
 
-###IanniX
+##IanniX
 Link: http://www.iannix.org/en/
 + Affords complex triggering;
 + Can be connected to other tools such as the Arduino, ;
@@ -74,10 +72,17 @@ Link: http://www.iannix.org/en/
 + Open-source;
 - Already complex for new users (needs better argumentation)???? hard for non-tech & non-programmers artists;
 
-###Behavioral trees
+##Behavioral trees
 Link: http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php
 + Complex cueing (i.e. more complex than a simple timeline)
 - Not focused on cue triggering;
+
+
+#Other software of interest
+
+##ZeroMCue
+Link: http://zeromq.org/
+Alternative to OSC (faster)
 
 #References
 '''Problems and Prospects for Intimate Musical Control of Computers, by Wessel and Wright, 2002.'''
@@ -95,4 +100,3 @@ Common text-book in HCI, that has a nice perspective on the user-centered design
 - Discussing it further with everyone (Blog entry);
 - Date?
 
- 
