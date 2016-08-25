@@ -58,6 +58,8 @@ Link: http://www.duration.cc/
 - No support to MIDI, DMX;
 - Simple cueing based on timelines;
 
+[[Review: Duration]]
+
 ##Libmapper
 Link: https://libmapper.github.io/
 + Support users to create advanced mappings for realtime applications;
