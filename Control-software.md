@@ -69,7 +69,7 @@ Link: https://libmapper.github.io/
 ##IanniX
 Link: http://www.iannix.org/en/
 + Affords complex triggering;
-+ Can be connected to other tools such as the Arduino, ;
++ Can be connected to other tools such as the Arduino ;
 + Supports OSC and MIDI;
 + Open-source;
 - Already complex for new users (needs better argumentation)???? hard for non-tech & non-programmers artists;
@@ -81,6 +81,11 @@ Link: http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees
 + Complex cueing (i.e. more complex than a simple timeline)
 - Not focused on cue triggering;
 
+##Unreal Behavior Tree editor
+Link: https://docs.unrealengine.com/latest/INT/Engine/AI/BehaviorTrees/
++ Graphical implementation of Behavior Trees;
++ Proof-of-concept of a "user-friendly" Gui for BTs that is used professionally;
+- Focused for making games
 
 #Other software of interest
 
