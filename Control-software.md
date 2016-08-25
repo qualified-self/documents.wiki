@@ -87,6 +87,8 @@ Link: https://docs.unrealengine.com/latest/INT/Engine/AI/BehaviorTrees/
 + Proof-of-concept of a "user-friendly" Gui for BTs that is used professionally;
 - Focused for making games
 
+Video: https://www.youtube.com/watch?v=q6vTg2roI6k
+
 #Other software of interest
 
 ##ZeroMCue
