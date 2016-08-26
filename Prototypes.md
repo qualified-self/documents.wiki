@@ -9,7 +9,7 @@
 * Input: Heart-beat, ECG or stethoscope (sound)
 * Output: Immersive image of "stars"
 
-1. User sits on chair and is "hooked up" into the system
+1. User sits on chair (with vibration/haptic) and is "hooked up" into the system.
 2. Ambient sound plays. Agent "fireflies" wander around (unsync), tend to stay at the horizon.
 3. Change in sound (drones/dramatic). Agents become bigger, slightly more excited, and tend to occupy more space (move up).
 4. Beginning of synching period: Agents flash *and* emit very dim sound which is the same as the sound of the user's heart. Agents synchronize between one another + with the heartbeat of the user (which influences them "more").
