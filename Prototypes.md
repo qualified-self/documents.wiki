@@ -27,3 +27,11 @@
 
 * Group of users
 * One biosignal channel
+
+### Scenario
+
+* Input: Heart-beat
+* Output: Immersive image of "stars"
+
+1. When people come in, they receive a sign that shows them "their" symbol (a star-shaped sign) which then appears on the projection, beating at the same pace as their heartbeat. There is also a sonification of each person's hearbeat. Finally, they also each have a vibropixel on them (vibration + LED). The vibropixel just beats at the same beat as their heartbeat.
+2. Heartbeats/stars's degree of synchrony is shown by lines between the "stars". The vibropixels then "drift" into acting like firefly agents whose objective is to synchronize with one another and to "match" the "group" hearbeat.
