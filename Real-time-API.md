@@ -52,13 +52,14 @@ The API will have the following characteristics:
 
 ## Functions
 
-* "Rescaler": rescale/stretch value in \[0, 1\] based on min/max value
-  * (x - min_x) / (max_x - min_x)
-  * might be combined with a simple/small median or low-pass filter to prevent outliers
 * "Smoother": low-pass filtering (exponential moving average)
 * "Normalizer": normalize data to a N(0, 1) in \[-inf, +inf\]
   * two modes: exponential moving normalization (adaptive) OR standard (full)
-* "Thresholder": "triggers" (0/1) when value goes over or below a certain threshold
+* "Thresholder": "triggers" (0/1) when value goes over or below a certain threshold (can be used for peak detection when combined with normalizer)
+* "Clamper"/"Constrainer": constrains (ie. "crops") value within a certain range (typically \[0, 1\] or \[-1, 1\])
+* "Rescaler": rescale/stretch value in \[0, 1\] based on min/max value
+  * (x - min_x) / (max_x - min_x)
+  * might be combined with a simple/small median or low-pass filter to prevent outliers
 
 # Some ideas (brainstorm)
 
