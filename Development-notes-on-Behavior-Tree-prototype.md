@@ -7,5 +7,6 @@ Some notes collected as I was developing / using the BT software prototype (Sofi
 * Blackboard variables are all global, which is dangerous: we need to be able to have local-scope blackboard variables.
 * Thinking about "tasks" to perform is not intuitive in every situation. For example: checking conditions such as "sync for at least 10 seconds".
 * It would be interesting, instead of the ProbabilityNode, to instead use RandomSequential and RandomSelector.
+  * Even better: We could have options (maybe a special decorator for ordered-composites ie. non-parallel composites) as to how to browse through the children of a node
 * Rename Sequential to Sequence.
 * ParallelNodes can be confusing, especially if one needs to run several subtrees in a loop. The Unreal engine uses a somewhat different approach. See https://docs.unrealengine.com/latest/INT/Engine/AI/BehaviorTrees/HowUE4BehaviorTreesDiffer/#specialhandlingforconcurrentbehaviors
