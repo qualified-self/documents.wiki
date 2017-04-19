@@ -84,5 +84,6 @@ Marc: Shit.
 # References/inspirations
 
 * [Plaquette](https://github.com/SofaPirate/Plaquette) An Arduino library/framework that implements these ideas
+* [Writing a better noise reducing analogRead](http://damienclarke.me/code/posts/writing-a-better-noise-reducing-analogread)
 * Mapping library Pd (Hand Christof Steiner)
 * Tempi (Alex Quessy)
